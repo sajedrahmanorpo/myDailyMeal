@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="DailyMeal logo">
+  <circle cx="80" cy="80" r="73" fill="#F3E6D3" stroke="#8A3B1E" stroke-width="7"/>
+  <circle cx="80" cy="80" r="53" fill="none" stroke="#8A3B1E" stroke-width="5"/>
+  <g stroke="#8A3B1E" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M80 114 V82" fill="none" stroke-width="9"/>
+    <path d="M80 86 C80 62 64 47 43 44 C45 68 60 83 80 86 Z" fill="#8A3B1E"/>
+    <path d="M80 86 C80 62 96 47 117 44 C115 68 100 83 80 86 Z" fill="#8A3B1E"/>
+  </g>
+  <g fill="none" stroke="#F3E6D3" stroke-width="4" stroke-linecap="round">
+    <path d="M75 79 C66 68 57 59 49 53"/>
+    <path d="M85 79 C94 68 103 59 111 53"/>
+  </g>
+</svg>

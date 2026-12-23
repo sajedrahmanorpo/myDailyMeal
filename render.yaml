@@ -1,0 +1,15 @@
+# Render Blueprint for the DailyMeal API (fallback hosting route).
+# Free tier: 512 MB RAM, sleeps after ~15 idle minutes, ~1 minute wake.
+# The food data ships inside the Docker image (read-only), so Render's
+# ephemeral filesystem is fine.
+services:
+  - type: web
+    name: dailymeal-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./apps/api/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: CORS_ORIGINS
+        value: https://demeter-xi-amber.vercel.app,http://localhost:3000
