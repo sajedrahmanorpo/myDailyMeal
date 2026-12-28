@@ -1,8 +1,30 @@
 <p align="center"><img src="assets/logo.svg" alt="DailyMeal logo" width="160" /></p>
 
-# DailyMeal
+<h1 align="center">DailyMeal</h1>
 
 Build your own meal plan — search foods, set grams, and see live protein and nutrition totals.
+
+<p align="center">
+  বাংলা · English
+</p>
+
+<p align="center">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-20303c">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688">
+  <img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-e4573d">
+</p>
+
+<p align="center">
+  <a href="https://demeter-xi-amber.vercel.app/">
+    <img alt="Live site" src="https://img.shields.io/badge/Live%20site-e4573d?style=for-the-badge">
+  </a>
+  <a href="https://demeter-api.vercel.app/health">
+    <img alt="Food API" src="https://img.shields.io/badge/Food%20API-20303c?style=for-the-badge">
+  </a>
+  <a href="https://github.com/sajedrahmanorpo/myDailyMeal/archive/refs/heads/main.zip">
+    <img alt="Download ZIP" src="https://img.shields.io/badge/Download%20ZIP-20303c?style=for-the-badge">
+  </a>
+</p>
 
 ## Why DailyMeal has its own food API
 
