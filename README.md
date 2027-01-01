@@ -141,3 +141,7 @@ DailyMeal helps you plan meals. It is not medical advice.
 
 MIT — see `LICENSE`. Food data: USDA FoodData Central, public domain;
 see `data/README.md`.
+
+---
+
+Made by Sajed Rahman

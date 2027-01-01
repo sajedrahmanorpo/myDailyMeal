@@ -516,6 +516,7 @@ export default function Home() {
         database, so searching never calls an outside service. DailyMeal helps you plan meals;
         it is not medical advice. For a health condition, talk to a doctor or dietitian.{" "}
         <Bn>খাবারের মান USDA থেকে নেওয়া, নিজেদের ডাটাবেসে রাখা। এটি চিকিৎসার পরামর্শ নয়।</Bn></p>
+        <p>Made by Sajed Rahman</p>
       </footer>
     </div>
   );
